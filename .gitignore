@@ -1,0 +1,6 @@
+#ignore everything at the top level
+/*
+
+# dont ignore
+!/.gitignore
+!/Open_Ended_Coding_Exercises/
