@@ -10,11 +10,13 @@ while watchlist:
         else:
             prices[coin] -= 1
 
-# The goal: buy each coin once it falls to 10 or less. If it isn't there yet, its price drops by 1 before the next round.
+""" Instructions for Drill
+The goal: buy each coin once it falls to 10 or less. If it isn't there yet, its price drops by 1 before the next round.
 
-# while watchlist: means "keep going while there's anything on the list." An empty list counts as false, so the loop ends by itself once you've bought everything.
+while watchlist: means "keep going while there's anything on the list." An empty list counts as false, so the loop ends by itself once you've bought everything.
 
-# Before you run it, guess:
+Before you run it, guess:
 
-# Which coin gets bought first?
-# How many rounds does the while make in total?
+Which coin gets bought first?
+How many rounds does the while make in total?
+"""

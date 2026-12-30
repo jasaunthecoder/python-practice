@@ -2,6 +2,7 @@
 
 buys = ["BTC", "SOL", "BTC", "ETH", "SOL", "BTC"]
 
+""" Instructions for Drill
 # 1. Start: turn buys into a set called owned. Print it.
 # 2. You buy a new coin, ADA. Put "ADA" into owned.
 # 3. You sell all your ETH. Take "ETH" out of owned.
@@ -9,6 +10,7 @@ buys = ["BTC", "SOL", "BTC", "ETH", "SOL", "BTC"]
 # 5. Check two coins: print whether "SOL" is in owned, then whether "DOGE" is. 
 # One should be True and the other False.
 # 6. Experiment: make your last line print(owned[0]) and see what happens.
+"""
 
 owned = set(buys)
 

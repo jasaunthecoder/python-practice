@@ -1,3 +1,4 @@
+"""
 #-----------Python Drill Exercise Instructions-------------------------#
 
 # Goal: go through the watchlist and buy a coin only if:
@@ -9,7 +10,7 @@
 
 #-----------Python Drill Exercise Instructions-------------------------#
 
-#-----------Psuedocode code goes underneath-------------------#
+#-----------Psuedocode code underneath-------------------#
 
 # check each coin in the watchlist:
 #     if the coin is in the wallet:
@@ -22,6 +23,8 @@
 #             print "not in wallet"
 
 #-----------Psuedocode code goes above-------------------------#
+"""
+
 wallet = ["BTC"]
 watchlist = ["BTC", "ETH", "SOL", "ADA", "DOGE"]
 prices = {"BTC": 60000, "ETH": 2100, "SOL": 120, "ADA": 0.40} #coins current price

@@ -1,3 +1,4 @@
+"""
 #-----------------------------------------------------------------------------------------#
 # Problem 2, part B: several coins
 
@@ -13,6 +14,9 @@
                     #print sell this coin at price
                 #else:
                     #wait on buying or selling this coin at price
+#-----------------------------------------------------------------------------------------#
+"""
+
 prices = {"BTC": 61000, "ETH": 1900, "SOL": 145, "ADA": 0.95}
 buy_below = {"BTC": 60000, "ETH": 1900, "SOL": 150, "ADA": 0.40}
 sell_above = {"BTC": 75000, "ETH": 2400, "SOL": 210, "ADA": 0.90}
@@ -23,6 +27,8 @@ for coin, price in prices.items(): #c in coin_c and price_c indicates the curren
         print(f"Sell {coin} at {price}")
     else:
         print(f"wait on buying or selling {coin} at {price}")
+
+"""
 # Your goal: print one buy, sell or wait line for each coin, using that coin's own price and its own limits.
 
 # It's done when:
@@ -30,3 +36,4 @@ for coin, price in prices.items(): #c in coin_c and price_c indicates the curren
 # You get four lines from one run, and each one is right.
 # You can add a fifth coin to the three dictionaries without changing any other code.
 # No coin names or prices are typed into your logic.
+"""

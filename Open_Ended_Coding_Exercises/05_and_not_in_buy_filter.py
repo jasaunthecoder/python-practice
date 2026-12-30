@@ -1,3 +1,4 @@
+""" PsuedoCode -  Drill instructions at bottom of script 
 # check if each coin in watchlist:
 #     if coin is in wallet: 
 #         print skip: 
@@ -6,7 +7,7 @@
 #             check the coin buy_below price in buy_below:
 #                 if the prices[coin] < buy_below[coin]:
 #                     print buy
-    
+"""    
     
 watchlist = ["BTC", "ETH", "SOL", "ADA", "DOGE"]
 wallet = ["BTC"]
